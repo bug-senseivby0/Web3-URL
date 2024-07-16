@@ -1,3 +1,7 @@
+---
+timezone: Asia/Bangkok
+---
+
 # Web3 URL 残酷共学第 1 期残酷指引
 
 > ⚠️ 正式开始前请确保你在身体上和精神上都处于合适的状态，请刻意练习，残酷面对 🆒。为方便检索 The First Web3 URL Intensive CoLearning 简写为 WICL1st，第 2 期即为WICL2nd，第 3 期即为 WICL3rd，以此类推。
@@ -57,14 +61,10 @@
 <!-- Content_START --> 
 ### 07.15
 
-举例示范：
-
-- 今日学习时间：XXXX
-- 学习内容小结：XXXX
+- 今日学习时间：30min
+- 学习内容小结：将学习材料全部浏览了一遍，公开课没有回放明天再看看。
 - Homework 部分（如果有安排需要填写证明完成）
 - Question and Ideas（有什么疑问/或者想法，可以记在这里，也可以分享到共学频道群讨论交流）
-
-
 
 ### 07.16
 
@@ -73,4 +73,5 @@ XXX
 ### 07.17
 
 XXX
+
 <!-- Content_END -->
