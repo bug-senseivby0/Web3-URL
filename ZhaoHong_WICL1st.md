@@ -1,3 +1,7 @@
+---
+timezone: Asia/Bangkok
+---
+
 # Web3 URL 残酷共学第 1 期残酷指引
 
 > ⚠️ 正式开始前请确保你在身体上和精神上都处于合适的状态，请刻意练习，残酷面对 🆒。为方便检索 The First Web3 URL Intensive CoLearning 简写为 WICL1st，第 2 期即为WICL2nd，第 3 期即为 WICL3rd，以此类推。
@@ -57,20 +61,44 @@
 <!-- Content_START --> 
 ### 07.15
 
-举例示范：
-
-- 今日学习时间：XXXX
-- 学习内容小结：XXXX
+- 今日学习时间：30min
+- 学习内容小结：将学习材料全部浏览了一遍，公开课没有回放明天再看看。
 - Homework 部分（如果有安排需要填写证明完成）
 - Question and Ideas（有什么疑问/或者想法，可以记在这里，也可以分享到共学频道群讨论交流）
 
-
-
 ### 07.16
 
-XXX
+- 今日学习时间：30min
+- 今日学习内容小结：通过视频转图文回看了公开课内容。
+
+可通过下面链接查看图文：
+https://l3ob.notion.site/Web3-URL-1-0cdfdb7041d94b6eab6b64d43b9a511c
+
+部分识别不够准确，不过不影响主要意思。
 
 ### 07.17
 
-XXX
+- 今日学习时间：30min
+- 学习内容小结：尝试做一下作业。
+- Homework 
+  - Find the ownership of an your favor NFT
+    - CryptoPunks ID 为 1 的 NFT 
+    - https://0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb.w3eth.io/punkIndexToAddress/1?returns=(address)
+  - Find the balance of an account in an ERC-20 contract (USDC / USDT)
+    - 看看 Vitalik 有多少 USDT
+    - https://0xdac17f958d2ee523a2206206994597c13d831ec7.w3eth.io/balanceOf/vitalik.eth?returns=(uint256)
+
+剩下两个留着明天再做。
+
+### 07.19
+
+- Homework
+  - Deploy a contract in auto model and say “hello world”
+    - https://0xcced993cea00aa983adc6ab9a6c1348f470da703.11155111.w3link.io/greet?returns=(string)
+  - Deploy a contract in manual model and say “hello world”
+    - https://0x401407b9884fdf0978ae166e9f233d884390dc55.11155111.w3link.io/
+
+### 07.20
+
+
 <!-- Content_END -->
